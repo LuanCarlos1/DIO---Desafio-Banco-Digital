@@ -10,6 +10,7 @@ public class Main {
         ccLuan.depositar(150);
         ccLuan.sacar(100);
         ccLuan.depositar(300);
+        ccLuan.transferir(200, cpLuan);
         ccLuan.imprimirExtrato();
         ccLuan.imprimirInfosConta();
         banco.listarContas();
